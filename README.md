@@ -1,21 +1,22 @@
 # Hackathon Team Sign-up
 
-A Python project that validates hackathon team registration and replacement rules.
+## About
 
-How to use it:
+A Python project that validates hackathon team registration and replacement rules for student teams and event organizers.
+
+## How to use it
 
 1. Download the project files.
-2. Run the registration and team status functions in rules.py.
-3. Run python -m pytest -q to check the rules.
+2. Run the registration and team status functions in `rules.py`.
+3. Run `python -m pytest -q` to check the rules.
 
-How to add a change:
+## How to add a change
+
 1. Create a branch from an issue.
 2. Make and test your changes.
-3. Open a pull request for review.
+3. Open a pull request and wait for a teammate to review and approve it before merging.
 
-
-
-Team:
+## Team
 
 - Khaled Alghamdi - Product Owner
 - Abdullah Alsharif - Software Developer
