@@ -11,12 +11,16 @@ from rules import can_register, team_status
 
 # can_register(members, has_designer, hours_before_start)  ->  True or False
 LIMIT_CASES = [
+    (5, True, 72, True),  # TC1
+    (6, True, 72, False), # TC2
     (4, True, 72, True),  # example: normal team
     # add TC1 and TC2 here, one per line
 ]
 
 # team_status(members, hours_since_drop)  ->  "active", "waiting" or "cancelled"
 SPECIAL_CASES = [
+    (2, 23, "waiting"),   # TC3
+(2, 24, "cancelled"), # TC4
     (3, 5, "active"),  # example: team still has enough members
     # add TC3 and TC4 here, one per line
 ]
