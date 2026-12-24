@@ -4,10 +4,16 @@ A Python project that validates hackathon team registration and replacement rule
 
 How to use it:
 
+1. Download the project files.
+2. Run the registration and team status functions in rules.py.
+3. Run python -m pytest -q to check the rules.
+
 How to add a change:
 1. Create a branch from an issue.
 2. Make and test your changes.
 3. Open a pull request for review.
+
+
 
 Team:
 
