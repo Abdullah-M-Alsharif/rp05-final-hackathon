@@ -16,7 +16,7 @@ def can_register(members: int, has_designer: bool, hours_before_start: int) -> b
         return False
     if not has_designer:
         return False
-    return MIN_MEMBERS <= members <= MAX_MEMBERS
+    return MIN_MEMBERS <= members <= MAX_MEMBERS 
 
 
 def team_status(members: int, hours_since_drop: int) -> str:
