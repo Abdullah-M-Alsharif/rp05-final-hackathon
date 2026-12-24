@@ -10,3 +10,8 @@ How to add a change:
 3. Open a pull request for review.
 
 Team:
+
+- Khaled Alghamdi - Product Owner
+- Abdullah Alsharif - Software Developer
+- Ahmad Bukhari - QA Tester
+- Aseel Alghamdi - QA Engineer
